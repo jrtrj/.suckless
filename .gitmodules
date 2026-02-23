@@ -1,0 +1,15 @@
+[submodule "dwm"]
+	path = dwm
+	url = https://github.com/jrtrj/my-dwm.git
+[submodule "dmenu"]
+	path = dmenu
+	url = https://github.com/jrtrj/my-dmenu.git
+[submodule "slock"]
+	path = slock
+	url = https://github.com/jrtrj/my-slock.git
+[submodule "slstatus"]
+	path = slstatus
+	url = https://github.com/jrtrj/my-slstatus.git
+[submodule "st"]
+	path = st
+	url = https://github.com/jrtrj/my-st.git
